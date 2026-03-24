@@ -1,0 +1,14 @@
+<!-- Placeholder para el logo de Golian -->
+<!-- Reemplaza este contenido con tu logo SVG real -->
+<!-- O coloca tu archivo de imagen (PNG/JPG) en esta carpeta y actualiza la referencia en Header.tsx -->
+
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="40" rx="8" fill="#1e40af"/>
+  <text x="60" y="25" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Golian</text>
+</svg>
+
+<!-- INSTRUCCIONES:
+1. Reemplaza este SVG con tu logo real
+2. Si tienes un archivo PNG/JPG, colócalo en esta carpeta
+3. Actualiza la referencia en src/components/Header.tsx
+4. Asegúrate de que el logo tenga buen contraste sobre el fondo blanco del header -->

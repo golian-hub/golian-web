@@ -1,0 +1,17 @@
+INSTRUCCIONES PARA EL LOGO DE GOLIAN:
+
+1. Coloca tu archivo de logo PNG aquí con el nombre: logo-golian.png
+2. El logo debe tener:
+   - Alto recomendado: 40px
+   - Ancho proporcional (máximo 150px)
+   - Fondo transparente preferiblemente
+   - Buen contraste sobre fondo blanco
+
+3. Si tienes un logo SVG, puedes convertirlo a PNG usando herramientas online como:
+   - https://cloudconvert.com/svg-to-png
+   - https://convertio.co/svg-png/
+
+4. Una vez colocado el archivo PNG, el header automáticamente lo mostrará.
+
+ARCHIVO TEMPORAL:
+Este archivo .txt debe ser eliminado una vez que coloques el logo-golian.png real.
