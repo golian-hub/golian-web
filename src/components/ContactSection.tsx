@@ -56,7 +56,7 @@ export default function ContactSection() {
                   </div>
                   <div>
                     <div className="text-white/50 text-sm">Email</div>
-                    <div className="text-white font-medium">contacto@golian.es</div>
+                    <div className="text-white font-medium">goliancompany@gmail.com</div>
                   </div>
                 </div>
               </div>
@@ -70,7 +70,7 @@ export default function ContactSection() {
                   </div>
                   <div>
                     <div className="text-white/50 text-sm">Teléfono</div>
-                    <div className="text-white font-medium">+34 123 456 789</div>
+                    <div className="text-white font-medium">+34 671 060 783</div>
                   </div>
                 </div>
               </div>
@@ -85,7 +85,7 @@ export default function ContactSection() {
                   </div>
                   <div>
                     <div className="text-white/50 text-sm">Ubicación</div>
-                    <div className="text-white font-medium">Madrid, España</div>
+                    <div className="text-white font-medium">Sevilla, España</div>
                   </div>
                 </div>
               </div>

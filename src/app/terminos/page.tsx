@@ -51,7 +51,7 @@ export default function TerminosPage() {
     },
     {
       title: "8. Ley aplicable",
-      content: "Estos términos se regirán e interpretarán de acuerdo con las leyes de España. Cualquier disputa será resuelta en los tribunales competentes de Madrid."
+      content: "Estos términos se regirán e interpretarán de acuerdo con las leyes de España. Cualquier disputa será resuelta en los tribunales competentes de Sevilla."
     },
     {
       title: "9. Modificaciones",
@@ -94,8 +94,8 @@ export default function TerminosPage() {
             <h2 className="text-xl font-semibold text-white mb-4">10. Contacto</h2>
             <p className="text-white/60 mb-4">Si tienes preguntas sobre estos términos, puedes contactarnos en:</p>
             <div className="bg-white/5 rounded-xl p-4 space-y-2">
-              <p className="text-white/80"><span className="text-cyan-400 font-medium">Email:</span> legal@golian.es</p>
-              <p className="text-white/80"><span className="text-cyan-400 font-medium">Dirección:</span> Madrid, España</p>
+              <p className="text-white/80"><span className="text-cyan-400 font-medium">Email:</span> goliancompany@gmail.com</p>
+              <p className="text-white/80"><span className="text-cyan-400 font-medium">Dirección:</span> Sevilla, España</p>
             </div>
           </div>
         </div>

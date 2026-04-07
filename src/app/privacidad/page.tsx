@@ -95,8 +95,8 @@ export default function PrivacidadPage() {
             <h2 className="text-xl font-semibold text-white mb-4">8. Contacto</h2>
             <p className="text-white/60 mb-4">Si tienes preguntas sobre esta política de privacidad, puedes contactarnos en:</p>
             <div className="bg-white/5 rounded-xl p-4 space-y-2">
-              <p className="text-white/80"><span className="text-purple-400 font-medium">Email:</span> privacidad@golian.es</p>
-              <p className="text-white/80"><span className="text-purple-400 font-medium">Dirección:</span> Madrid, España</p>
+              <p className="text-white/80"><span className="text-purple-400 font-medium">Email:</span> goliancompany@gmail.com</p>
+              <p className="text-white/80"><span className="text-purple-400 font-medium">Dirección:</span> Sevilla, España</p>
             </div>
           </div>
         </div>

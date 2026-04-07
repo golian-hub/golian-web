@@ -113,7 +113,7 @@ export default function Footer() {
               </div>
               <div>
                 <div className="text-white/40 text-xs">Email</div>
-                <div className="text-white text-sm">contacto@golian.es</div>
+                <div className="text-white text-sm">goliancompany@gmail.com</div>
               </div>
             </div>
             <div className="flex items-center justify-center gap-3">
@@ -124,7 +124,7 @@ export default function Footer() {
               </div>
               <div>
                 <div className="text-white/40 text-xs">Teléfono</div>
-                <div className="text-white text-sm">+34 123 456 789</div>
+                <div className="text-white text-sm">+34 671 060 783</div>
               </div>
             </div>
             <div className="flex items-center justify-center md:justify-end gap-3">
@@ -136,7 +136,7 @@ export default function Footer() {
               </div>
               <div>
                 <div className="text-white/40 text-xs">Ubicación</div>
-                <div className="text-white text-sm">Madrid, España</div>
+                <div className="text-white text-sm">Sevilla, España</div>
               </div>
             </div>
           </div>
