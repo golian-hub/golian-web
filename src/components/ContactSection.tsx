@@ -1,7 +1,7 @@
 'use client';
 
 import { useForm } from 'react-hook-form';
-import { saveContactMessage } from '@/lib/supabase';
+import { sendContactMessage } from '@/app/actions/contact';
 import { useToast } from '@/contexts/ToastContext';
 
 interface ContactFormData {
@@ -15,7 +15,7 @@ export default function ContactSection() {
   const { addToast } = useToast();
 
   const onSubmit = async (data: ContactFormData) => {
-    const result = await saveContactMessage(data);
+    const result = await sendContactMessage(data);
     if (result.success) {
       addToast('¡Mensaje enviado exitosamente! Te contactaremos pronto.', 'success');
       reset();
